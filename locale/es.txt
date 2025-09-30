@@ -1,0 +1,113 @@
+#: locale=es
+
+## Media
+
+### Título
+panorama_8D8B52E4_8229_2B64_41D0_E5A6B656B404.label = 1.Entrada
+panorama_8CC5F7FD_8228_E964_41D5_0D3C4B3C72DC.label = 2.Sala de estar_01
+panorama_8CF0A180_8227_299D_41CA_FBE6CACD1BE3.label = 2.Sala de estar_02
+panorama_8CF6584A_8227_26AC_41BB_FD6DD7C3ACA0.label = 2.Sala de estar_03
+panorama_8CFB85EC_8227_2965_4197_C9778737C306.label = 3.Sala de reunion_01
+panorama_8CEA13CE_8227_E9A4_41C5_7E2AB5367AF4.label = 3.Sala de reunion_02
+panorama_8C9C4BA6_8227_19E4_41C0_C00E47AC2F90.label = 4.Escritorios_01
+panorama_8C92D480_8227_2F9C_41A8_75ECE09698CA.label = 4.Escritorios_02
+panorama_8C9B5AD6_8227_7BA5_41DD_DAD2166AB9DA.label = 4.Escritorios_03
+panorama_8CEF890A_8227_26AD_41B6_02FB341B0C62.label = 5.Comedor_01
+panorama_8C8542C1_8238_EB9C_41D2_31554CA4912A.label = 5.Comedor_02
+panorama_8C889F46_8239_1AA4_41C6_0E0E13E951D8.label = 6.Sala de descanso_01
+panorama_8C9A246E_8239_2F65_41B6_1F7ECEE4FF2A.label = 6.Sala de descanso_02
+
+## Skin
+
+### Imágen
+Image_4199AAC1_54D9_2CB9_41D0_0AE325D2EA25_mobile.url = skin/Image_4199AAC1_54D9_2CB9_41D0_0AE325D2EA25_mobile_es.png
+Image_46158093_54D9_3CD9_41C7_B6255B6F72EB_mobile.url = skin/Image_46158093_54D9_3CD9_41C7_B6255B6F72EB_mobile_es.png
+Image_4C1C068B_CB3E_594E_41D7_2297BC283FB6.url = skin/Image_4C1C068B_CB3E_594E_41D7_2297BC283FB6_es.png
+Image_4F33925B_54EA_DC49_41A1_0FB9FADEC888_mobile.url = skin/Image_4F33925B_54EA_DC49_41A1_0FB9FADEC888_mobile_es.png
+Image_5AED31D8_4D8C_F82A_4156_FE9649E25F48.url = skin/Image_5AED31D8_4D8C_F82A_4156_FE9649E25F48_es.png
+Image_5B370031_4D8C_387D_41B9_3BE7FA8C79CA.url = skin/Image_5B370031_4D8C_387D_41B9_3BE7FA8C79CA_es.png
+Image_5BBC5C65_43B5_5E07_41A6_1345CF1655E3_mobile.url = skin/Image_5BBC5C65_43B5_5E07_41A6_1345CF1655E3_mobile_es.png
+Image_656C8BB8_43F5_5A0E_41D0_24500B5AD9DD.url = skin/Image_656C8BB8_43F5_5A0E_41D0_24500B5AD9DD_es.png
+Image_656C8BB8_43F5_5A0E_41D0_24500B5AD9DD_mobile.url = skin/Image_656C8BB8_43F5_5A0E_41D0_24500B5AD9DD_mobile_es.png
+Image_69F8A32C_438D_CA06_41A6_D573BBB991DE_mobile.url = skin/Image_69F8A32C_438D_CA06_41A6_D573BBB991DE_mobile_es.png
+Image_6EB4A155_4395_4606_41A1_0C9E15D03A38.url = skin/Image_6EB4A155_4395_4606_41A1_0C9E15D03A38_es.png
+Image_6EB4A155_4395_4606_41A1_0C9E15D03A38_mobile.url = skin/Image_6EB4A155_4395_4606_41A1_0C9E15D03A38_mobile_es.png
+Image_7556058E_5516_A6C5_41D4_DF28DFB6EA06_mobile.url = skin/Image_7556058E_5516_A6C5_41D4_DF28DFB6EA06_mobile_es.png
+Image_854BA266_5516_A245_41C9_63F8B31E2289_mobile.url = skin/Image_854BA266_5516_A245_41C9_63F8B31E2289_mobile_es.png
+Image_85FFCBB2_5512_A2DD_41D3_C92E4491CC7F_mobile.url = skin/Image_85FFCBB2_5512_A2DD_41D3_C92E4491CC7F_mobile_es.png
+Image_8720A393_5512_A2DC_41D2_110B0C6A3679_mobile.url = skin/Image_8720A393_5512_A2DC_41D2_110B0C6A3679_mobile_es.png
+Image_874513C2_5513_E2BD_41BC_49786838DCD2_mobile.url = skin/Image_874513C2_5513_E2BD_41BC_49786838DCD2_mobile_es.png
+Image_88683FDA_550E_A24D_41C3_F8BC34188B4C_mobile.url = skin/Image_88683FDA_550E_A24D_41C3_F8BC34188B4C_mobile_es.png
+Image_894F8A8B_5512_62C3_41D3_D777A07878F9_mobile.url = skin/Image_894F8A8B_5512_62C3_41D3_D777A07878F9_mobile_es.png
+Image_8C51D9F4_550D_EE45_41CA_715E8DFD21E1_mobile.url = skin/Image_8C51D9F4_550D_EE45_41CA_715E8DFD21E1_mobile_es.png
+Image_9A79D7B3_5512_A2C3_41D0_2C3A266056A4_mobile.url = skin/Image_9A79D7B3_5512_A2C3_41D0_2C3A266056A4_mobile_es.png
+Image_B8B085A4_5536_66C5_41C3_16AACB0D5C31_mobile.url = skin/Image_B8B085A4_5536_66C5_41C3_16AACB0D5C31_mobile_es.png
+Image_B8B115A6_5536_66C5_41C4_0C0F0552AD46_mobile.url = skin/Image_B8B115A6_5536_66C5_41C4_0C0F0552AD46_mobile_es.png
+Image_B8B125A5_5536_66C7_41D5_1B41BC4A02C1_mobile.url = skin/Image_B8B125A5_5536_66C7_41D5_1B41BC4A02C1_mobile_es.png
+Image_B8B155A5_5536_66C7_4177_E692778713F2_mobile.url = skin/Image_B8B155A5_5536_66C7_4177_E692778713F2_mobile_es.png
+Image_B8B195A5_5536_66C7_41B1_903DECF64C26_mobile.url = skin/Image_B8B195A5_5536_66C7_41B1_903DECF64C26_mobile_es.png
+Image_B8B1A5A5_5536_66C7_41D1_62507513677B_mobile.url = skin/Image_B8B1A5A5_5536_66C7_41D1_62507513677B_mobile_es.png
+Image_B8B1F5A4_5536_66C5_418C_75AAAF9BB0B1_mobile.url = skin/Image_B8B1F5A4_5536_66C5_418C_75AAAF9BB0B1_mobile_es.png
+Image_B8B2C5A6_5536_66C5_41D3_F7CF87A85636_mobile.url = skin/Image_B8B2C5A6_5536_66C5_41D3_F7CF87A85636_mobile_es.png
+Image_B8F87A77_5537_E243_41C3_A658813E679A_mobile.url = skin/Image_B8F87A77_5537_E243_41C3_A658813E679A_mobile_es.png
+Image_B8F8BA77_5537_E243_41C6_A4AD05436705_mobile.url = skin/Image_B8F8BA77_5537_E243_41C6_A4AD05436705_mobile_es.png
+Image_B8F8DA77_5537_E243_41AF_E442A7DCC09C_mobile.url = skin/Image_B8F8DA77_5537_E243_41AF_E442A7DCC09C_mobile_es.png
+Image_B8F8EA77_5537_E243_41D3_5D1557B71530_mobile.url = skin/Image_B8F8EA77_5537_E243_41D3_5D1557B71530_mobile_es.png
+Image_B8F9EA76_5537_E245_41C7_D1803A313D4F_mobile.url = skin/Image_B8F9EA76_5537_E245_41C7_D1803A313D4F_mobile_es.png
+Image_B8FB0A78_5537_E24D_41BC_A6CE878E76D4_mobile.url = skin/Image_B8FB0A78_5537_E24D_41BC_A6CE878E76D4_mobile_es.png
+Image_B8FB5A78_5537_E24D_41D4_D1EE8FD17C3A_mobile.url = skin/Image_B8FB5A78_5537_E24D_41D4_D1EE8FD17C3A_mobile_es.png
+Image_B8FB7A78_5537_E24D_41D2_EB6343388001_mobile.url = skin/Image_B8FB7A78_5537_E24D_41D2_EB6343388001_mobile_es.png
+Image_BFDC1DEE_5536_A644_41B1_234DB8E511FE_mobile.url = skin/Image_BFDC1DEE_5536_A644_41B1_234DB8E511FE_mobile_es.png
+Image_BFDC4DEE_5536_A644_41CC_957E6E9C2009_mobile.url = skin/Image_BFDC4DEE_5536_A644_41CC_957E6E9C2009_mobile_es.png
+Image_BFDCADEE_5536_A644_41B0_2AE6DC2046D1_mobile.url = skin/Image_BFDCADEE_5536_A644_41B0_2AE6DC2046D1_mobile_es.png
+Image_BFDD3DF0_5536_A65C_41C5_D4DB6233EA7D_mobile.url = skin/Image_BFDD3DF0_5536_A65C_41C5_D4DB6233EA7D_mobile_es.png
+Image_BFDD8DEF_5536_A643_41D4_4AAEB9CEAAF9_mobile.url = skin/Image_BFDD8DEF_5536_A643_41D4_4AAEB9CEAAF9_mobile_es.png
+Image_BFDD9DEF_5536_A643_41CE_D03DE43E8AA4_mobile.url = skin/Image_BFDD9DEF_5536_A643_41CE_D03DE43E8AA4_mobile_es.png
+Image_BFDDDDEF_5536_A643_41CB_81FE5A12E935_mobile.url = skin/Image_BFDDDDEF_5536_A643_41CB_81FE5A12E935_mobile_es.png
+Image_BFDDEDEF_5536_A643_41D4_89B1E9E020FE_mobile.url = skin/Image_BFDDEDEF_5536_A643_41D4_89B1E9E020FE_mobile_es.png
+Image_D96692C0_5573_A2BD_41B9_5B1948E6E5E4_mobile.url = skin/Image_D96692C0_5573_A2BD_41B9_5B1948E6E5E4_mobile_es.png
+Image_DA7B1617_5577_E5C4_419B_50D9DDA19762_mobile.url = skin/Image_DA7B1617_5577_E5C4_419B_50D9DDA19762_mobile_es.png
+
+### Texto Multilínea
+HTMLText_8AE97286_CB16_7946_41DB_9EB8C064839B_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4120667522464716vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.41vh;font-family:'Gotham Thin';">Seleccione estilo</SPAN></SPAN></DIV></div>
+HTMLText_F542DE94_CB16_495B_41E0_FC5E82F97DC6_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4120667522464716vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.41vh;font-family:'Gotham Thin';">Seleccione estilo</SPAN></SPAN></DIV></div>
+HTMLText_F56BF5ED_CB16_DACA_41D8_508B6E42AF2E_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4120667522464716vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.41vh;font-family:'Gotham Thin';">Seleccione estilo</SPAN></SPAN></DIV></div>
+HTMLText_7F0CDF20_449D_5A3D_41B0_F27CA0C0469E_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4120667522464716vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.41vh;font-family:'Gotham Thin';">Seleccione estilo</SPAN></SPAN></DIV></div>
+HTMLText_208E4193_448C_C602_41C8_E3858AE39C52_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814827vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Soft</SPAN></SPAN></DIV></div>
+HTMLText_F56BD5ED_CB16_DACA_41DF_986F393FADC5_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814827vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Soft</SPAN></SPAN></DIV></div>
+HTMLText_8AE91286_CB16_7946_41E6_EC59E32A6EF4_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814827vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Soft</SPAN></SPAN></DIV></div>
+HTMLText_F542FE94_CB16_495B_41DC_0EDF2BA26AFE_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814827vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Soft</SPAN></SPAN></DIV></div>
+HTMLText_F542BE94_CB16_495B_41E3_58E42076EFBD_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814827vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Urban</SPAN></SPAN></DIV></div>
+HTMLText_8AE8D285_CB16_793A_41C6_7DCB26366C84_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814827vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Urban</SPAN></SPAN></DIV></div>
+HTMLText_20546BD4_448C_BA05_41C3_8DE841DA5874_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814827vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Urban</SPAN></SPAN></DIV></div>
+HTMLText_F56B15ED_CB16_DACA_41D9_B12E02410928_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814827vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Urban</SPAN></SPAN></DIV></div>
+HTMLText_5712D6EC_4D8E_3498_41D1_D88806277617_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Medium';">Antracita</SPAN></SPAN></DIV></div>
+HTMLText_57052B51_4D8E_1D88_41CB_CD327DEC437B_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Medium';">Giade</SPAN></SPAN></DIV></div>
+HTMLText_5885E08B_4CB6_EC99_41D1_B76B06426805_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Medium';">Golden</SPAN></SPAN></DIV></div>
+HTMLText_54FE9EF4_4DB6_148F_41C3_D5EF154247FF_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Medium';">Terra</SPAN></SPAN></DIV></div>
+HTMLText_63347866_43F7_4602_41B0_4A59AFF521C8_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Thin';">Seleccione color</SPAN></SPAN></DIV></div>
+HTMLText_5577746E_55F2_6645_41CD_791E48C109D5_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:3.84px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.84px;font-family:'Gotham Medium';">Línea </SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:3.84px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.84px;font-family:'Gotham Medium';">Elementa</SPAN></SPAN></DIV></div>
+HTMLText_55789230_55FE_BDDD_41B0_D9EE4EB9E263_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:3.84px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.84px;font-family:'Gotham Medium';">Paseo</SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:3.84px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.84px;font-family:'Gotham Medium';">Virtual</SPAN></SPAN></DIV></div>
+HTMLText_5B7831E7_43BB_C602_41CF_6E1E7AA1234F_mobile.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:5.12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:3.84px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:5.12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:3.84px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Thin';">Seleccione ambiente</SPAN></SPAN></DIV></div>
+HTMLText_7DCB6AE4_4E94_281B_41C3_40F452916B77.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:0%;text-align:left;font-size:16px;"><SPAN STYLE="vertical-align:super;display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:16px;font-family:'Gotham';">Seleccione ubicación</SPAN></SPAN></DIV></div>
+HTMLText_191F987B_44BD_4602_41C8_BBD0D28A1CDF_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:1.9255455712451863vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.93vh;font-family:'Gotham Light';">Estilo Urban</SPAN></SPAN></DIV></div>
+HTMLText_182D50A2_44B4_C602_41B2_60400B2DB24C_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.1822849807445457vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.18vh;font-family:'Gotham Medium';">Paseo Virtual | Grupo Euro</SPAN></SPAN></DIV></div>
+HTMLText_5C80C93D_5271_D053_41B6_497029BB23CB.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.097222222222228vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:4.1vh;font-family:'Gotham Medium';">Comedor | </SPAN><SPAN STYLE="color:#eaffc3;font-size:4.1vh;font-family:'Gotham Medium';">Giade</SPAN></SPAN></DIV></div>
+HTMLText_5CBC02E0_5272_D1F1_41C3_47C7712A05AE.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.097222222222228vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:4.1vh;font-family:'Gotham Medium';">Comedor | </SPAN><SPAN STYLE="color:#ffcc99;font-size:4.1vh;font-family:'Gotham Medium';">Terra</SPAN></SPAN></DIV></div>
+HTMLText_5D29DEDB_5271_31D6_41CC_FCD38967EA4D.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.097222222222228vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:4.1vh;font-family:'Gotham Medium';">Entrada | </SPAN><SPAN STYLE="color:#fde655;font-size:4.1vh;font-family:'Gotham Medium';">Gold</SPAN></SPAN></DIV></div>
+HTMLText_182D50A2_44B4_C602_41B2_60400B2DB24C.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.097222222222228vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:4.1vh;font-family:'Gotham Medium';">Paseo Virtual | Grupo Euro</SPAN></SPAN></DIV></div>
+HTMLText_5D4345CB_5271_D036_41C8_307D55590F6F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.097222222222228vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:4.1vh;font-family:'Gotham Medium';">Sala de reunión |</SPAN><SPAN STYLE="color:#555556;font-size:4.1vh;font-family:'Gotham Medium';"> </SPAN><SPAN STYLE="color:#8e8d8d;font-size:4.1vh;font-family:'Gotham Medium';">Antracita</SPAN></SPAN></DIV></div>
+HTMLText_1E96318B_44BD_C602_41C7_3E19B65FE8B2_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:1.9255455712451863vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.93vh;font-family:'Gotham Light';">Estilo Soft</SPAN></SPAN></DIV></div>
+HTMLText_FB15FE37_5576_A5C3_41BF_B6673F4CA673_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:11.2px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:11.2px;font-family:'Gotham Light';">Antracita</SPAN></SPAN></DIV></div>
+HTMLText_F9168A27_5576_EDC3_41C2_66F038A7CFC8_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:11.2px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:11.2px;font-family:'Gotham Light';">Giade</SPAN></SPAN></DIV></div>
+HTMLText_F2B208CF_5576_AE43_41CA_3B610D53B99D_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:11.2px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:11.2px;font-family:'Gotham Light';">Golden</SPAN></SPAN></DIV></div>
+HTMLText_FF4A9987_5576_EEC3_41A6_F8E9B72189D6_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:11.2px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:11.2px;font-family:'Gotham Light';">Terra</SPAN></SPAN></DIV></div>
+HTMLText_44659CBC_54DA_E4CF_41AC_86BC7012B0B3_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:18.88px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18.88px;font-family:'Gotham Medium';">Línea Elementa | Grupo Euro</SPAN></SPAN></DIV></div>
+HTMLText_42B0B1D3_CB36_7ADE_41E3_AE32DABF4447.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:right;font-size:4.450149764655542vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham';">Presione </SPAN><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham Medium';">Maximizar pantalla </SPAN><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham';">y luego el ícono de</SPAN><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham Medium';"> Play</SPAN><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham';"> en el centro de la pantalla.</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = CoWorking_WEB
